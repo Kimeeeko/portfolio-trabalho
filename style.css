@@ -1,0 +1,197 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background:#281218;
+    color: white;
+}
+
+header {
+    background: #381c23;
+    color: white;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+/* Home */
+
+.home {
+    background: #1d0f12;      
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;        /* centraliza horizontalmente */
+    text-align: center;
+    box-shadow: 0 0 15px #000;
+}
+
+.card-home h2 {
+    margin-bottom: 15px;
+}
+
+.card-home p {
+    font-size: 1.1em;
+    opacity: 0.9;
+}
+
+.img-home {
+   
+    width: 180px;          
+    height: 180px;
+    object-fit: cover;     
+    border-radius: 50%;    
+    margin-bottom: 20px;
+    border: 3px solid #3a1e22;
+}
+
+
+/* Sobre mim */
+
+.sobre_mim {
+    background: #1d0f12;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 90%;         
+    max-width: 900px;   
+    margin: 20px auto;  /* centraliza */
+    box-shadow: 0 0 15px #000;
+    text-align: center; /* deixa a imagem e o texto alinhados */
+}
+
+.img-sobre {
+   
+    width: 180px;          
+    height: 180px;
+    object-fit: cover;     
+    border-radius: 50%;    
+    margin-bottom: 20px;
+    border: 3px solid #3a1e22;
+}
+
+
+
+/* Catalogo */
+
+.card-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* quebra linha se faltar espaço */
+    display:flex;
+    justify-content: center;
+}
+
+.card {
+    background: #1d0f12; /* combina com seu tema vinho/escuro */
+    color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #0007;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #0009;
+}
+
+.btn-card {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #3a1e22;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-card:hover {
+    background: #542c31;
+}
+
+.card-img {
+    
+    width: 100%;
+    height: 200px;           
+    object-fit: cover;       
+    border-radius: 10px;     
+    display: block;         
+}
+
+.card-img-2 {
+    
+    height: 75px;       
+    width: 100%;         
+    object-fit: cover;   
+    display: block;  
+    margin-bottom: 109px;
+}
+
+
+/* Contato */
+.container_contato {
+    background: #1d0f12;
+    color: white;
+    padding: 40px;
+    margin: 40px auto;
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #000;
+    
+}
+
+.container_contato h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+/* Formulário */
+form {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin: 12px 0 5px;
+}
+
+input, textarea {
+    background: #2e191b;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    color: white;
+    resize: none;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    background: #542c31;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #754046;
+}
